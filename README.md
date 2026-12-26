@@ -71,7 +71,7 @@ legal_chatbot_gemini/
     └── index.html       ← Chat UI
 ```
 
-## NLP Concepts Used (for your report)
+## NLP Concepts Used
 - Prompt Engineering – System prompt shapes bot behavior
 - Context Management – Full conversation history passed each turn
 - Intent Classification – LLM routes legal topic queries
