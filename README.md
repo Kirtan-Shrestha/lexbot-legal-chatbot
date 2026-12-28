@@ -1,5 +1,5 @@
-# LexBot – AI Legal Chatbot (Gemini Version)
-### NLP Subject Project | Powered by Google Gemini (Free)
+# LexBot – AI Legal Chatbot 
+
 
 ---
 
